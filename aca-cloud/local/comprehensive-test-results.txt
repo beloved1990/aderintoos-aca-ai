@@ -1,0 +1,199 @@
+
+> aderintoos-aca-ai@2.0.0-rc.3 test
+> node security.test.mjs && node orchestration.test.mjs && node operations.test.mjs && node platform.test.mjs && node tenant.test.mjs && node validation.test.mjs && node citation.test.mjs && node teaching.test.mjs && node publication.test.mjs && node --test checks.test.mjs
+
+Security tests passed
+Workflow approval, failure, persistence, resume, review and deletion passed
+Scheduler tests passed
+Platform tests passed
+Authenticated validation endpoint passed
+Tenant isolation and session tests passed
+PASS workflow grant
+PASS workflow funding
+PASS workflow conference
+PASS workflow collaboration
+PASS workflow proposalreview
+PASS workflow thesisreview
+PASS workflow supervisionplan
+PASS workflow meeting
+PASS workflow promotion
+PASS workflow cv
+PASS workflow careerplan
+PASS workflow annual
+PASS workflow development
+PASS workflow lecture
+PASS workflow curriculum
+PASS workflow lesson
+PASS workflow exam
+PASS workflow manuscript
+PASS workflow journal
+PASS workflow references
+PASS workflow reviewer
+PASS invalid inputs and provider failures do not save drafts
+PASS persisted records after reopening
+PASS mocked scholarly discovery and provider error
+Citation validation: normalization, malformed input, metadata match, missing DOI, rate limit, mismatched DOI and network failure passed (mocked).
+PASS valid 100-mark assessment
+PASS wrong total
+PASS negative marks
+PASS fractional marks
+PASS duplicate question
+PASS unknown outcome
+PASS missing answer
+PASS rubric mismatch
+PASS invalid Bloom label
+PASS null question
+PASS empty assessment
+PASS uncovered outcome warning
+PASS teaching prompt lecture
+PASS teaching prompt curriculum
+PASS teaching prompt lesson
+PASS teaching prompt exam
+PASS valid manifest
+PASS wrong title
+PASS wrong year
+PASS unknown citation
+PASS uncited literature claim
+PASS duplicate reference
+PASS duplicate DOI
+PASS invalid DOI
+PASS unsupported result
+PASS result with evidence locator
+PASS null reference
+PASS null claim
+PASS missing DOI
+PASS unavailable verification warning
+PASS publication prompt manuscript
+PASS publication prompt journal
+PASS publication prompt references
+PASS publication prompt reviewer
+TAP version 13
+# Subtest: career unmet
+ok 1 - career unmet
+  ---
+  duration_ms: 1.4723
+  type: 'test'
+  ...
+# Subtest: career missing policy
+ok 2 - career missing policy
+  ---
+  duration_ms: 0.105226
+  type: 'test'
+  ...
+# Subtest: funding valid
+ok 3 - funding valid
+  ---
+  duration_ms: 0.555002
+  type: 'test'
+  ...
+# Subtest: funding expired
+ok 4 - funding expired
+  ---
+  duration_ms: 0.104655
+  type: 'test'
+  ...
+# Subtest: funding invalid date
+ok 5 - funding invalid date
+  ---
+  duration_ms: 0.084696
+  type: 'test'
+  ...
+# Subtest: funding excess
+ok 6 - funding excess
+  ---
+  duration_ms: 0.088381
+  type: 'test'
+  ...
+# Subtest: funding negative
+ok 7 - funding negative
+  ---
+  duration_ms: 0.073489
+  type: 'test'
+  ...
+# Subtest: supervision valid
+ok 8 - supervision valid
+  ---
+  duration_ms: 0.215619
+  type: 'test'
+  ...
+# Subtest: supervision privacy
+ok 9 - supervision privacy
+  ---
+  duration_ms: 0.352071
+  type: 'test'
+  ...
+# Subtest: admin valid
+ok 10 - admin valid
+  ---
+  duration_ms: 0.344971
+  type: 'test'
+  ...
+# Subtest: admin duplicate
+ok 11 - admin duplicate
+  ---
+  duration_ms: 0.16193
+  type: 'test'
+  ...
+# Subtest: admin false completion
+ok 12 - admin false completion
+  ---
+  duration_ms: 0.113578
+  type: 'test'
+  ...
+# Subtest: quality critical
+ok 13 - quality critical
+  ---
+  duration_ms: 0.051176
+  type: 'test'
+  ...
+# Subtest: quality resolution
+ok 14 - quality resolution
+  ---
+  duration_ms: 0.07406
+  type: 'test'
+  ...
+# Subtest: quality unsupported resolution
+ok 15 - quality unsupported resolution
+  ---
+  duration_ms: 0.039318
+  type: 'test'
+  ...
+# Subtest: unknown
+ok 16 - unknown
+  ---
+  duration_ms: 0.120399
+  type: 'test'
+  ...
+# Subtest: null
+ok 17 - null
+  ---
+  duration_ms: 0.034021
+  type: 'test'
+  ...
+# Subtest: teaching invalid
+ok 18 - teaching invalid
+  ---
+  duration_ms: 0.225744
+  type: 'test'
+  ...
+# Subtest: publication invalid
+ok 19 - publication invalid
+  ---
+  duration_ms: 0.19575
+  type: 'test'
+  ...
+# Subtest: career unknown and unmet distinguished
+ok 20 - career unknown and unmet distinguished
+  ---
+  duration_ms: 0.148059
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 80.310019

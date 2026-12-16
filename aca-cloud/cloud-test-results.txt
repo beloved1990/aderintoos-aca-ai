@@ -1,0 +1,62 @@
+
+> aderintoos-aca-cloud@2.0.0-rc.4 test
+> node --test cloud.test.mjs
+
+TAP version 13
+# Subtest: reject missing token
+ok 1 - reject missing token
+  ---
+  duration_ms: 1.720181
+  type: 'test'
+  ...
+# Subtest: reject other account
+ok 2 - reject other account
+  ---
+  duration_ms: 22.025474
+  type: 'test'
+  ...
+# Subtest: reject GET
+ok 3 - reject GET
+  ---
+  duration_ms: 0.12195
+  type: 'test'
+  ...
+# Subtest: list forwards user token
+ok 4 - list forwards user token
+  ---
+  duration_ms: 0.743468
+  type: 'test'
+  ...
+# Subtest: insert ignores supplied owner
+ok 5 - insert ignores supplied owner
+  ---
+  duration_ms: 1.137881
+  type: 'test'
+  ...
+# Subtest: agent saves draft
+ok 6 - agent saves draft
+  ---
+  duration_ms: 0.759782
+  type: 'test'
+  ...
+# Subtest: invalid record
+ok 7 - invalid record
+  ---
+  duration_ms: 0.477716
+  type: 'test'
+  ...
+# Subtest: validation
+ok 8 - validation
+  ---
+  duration_ms: 0.582931
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 119.485708

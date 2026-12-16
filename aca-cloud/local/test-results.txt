@@ -1,0 +1,33 @@
+
+> aderintoos-aca-ai@2.0.0-rc.3 test
+> node security.test.mjs && node orchestration.test.mjs && node operations.test.mjs && node platform.test.mjs && node tenant.test.mjs && node validation.test.mjs
+
+Security tests passed
+Workflow approval, failure, persistence, resume, review and deletion passed
+Scheduler tests passed
+Platform tests passed
+Tenant isolation and session tests passed
+PASS workflow grant
+PASS workflow funding
+PASS workflow conference
+PASS workflow collaboration
+PASS workflow proposalreview
+PASS workflow thesisreview
+PASS workflow supervisionplan
+PASS workflow meeting
+PASS workflow promotion
+PASS workflow cv
+PASS workflow careerplan
+PASS workflow annual
+PASS workflow development
+PASS workflow lecture
+PASS workflow curriculum
+PASS workflow lesson
+PASS workflow exam
+PASS workflow manuscript
+PASS workflow journal
+PASS workflow references
+PASS workflow reviewer
+PASS invalid inputs and provider failures do not save drafts
+PASS persisted records after reopening
+PASS mocked scholarly discovery and provider error

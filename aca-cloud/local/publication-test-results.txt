@@ -1,0 +1,68 @@
+
+> aderintoos-aca-ai@2.0.0-rc.3 test
+> node security.test.mjs && node orchestration.test.mjs && node operations.test.mjs && node platform.test.mjs && node tenant.test.mjs && node validation.test.mjs && node citation.test.mjs && node teaching.test.mjs && node publication.test.mjs
+
+Security tests passed
+Workflow approval, failure, persistence, resume, review and deletion passed
+Scheduler tests passed
+Platform tests passed
+Tenant isolation and session tests passed
+PASS workflow grant
+PASS workflow funding
+PASS workflow conference
+PASS workflow collaboration
+PASS workflow proposalreview
+PASS workflow thesisreview
+PASS workflow supervisionplan
+PASS workflow meeting
+PASS workflow promotion
+PASS workflow cv
+PASS workflow careerplan
+PASS workflow annual
+PASS workflow development
+PASS workflow lecture
+PASS workflow curriculum
+PASS workflow lesson
+PASS workflow exam
+PASS workflow manuscript
+PASS workflow journal
+PASS workflow references
+PASS workflow reviewer
+PASS invalid inputs and provider failures do not save drafts
+PASS persisted records after reopening
+PASS mocked scholarly discovery and provider error
+Citation validation: normalization, malformed input, metadata match, missing DOI, rate limit, mismatched DOI and network failure passed (mocked).
+PASS valid 100-mark assessment
+PASS wrong total
+PASS negative marks
+PASS fractional marks
+PASS duplicate question
+PASS unknown outcome
+PASS missing answer
+PASS rubric mismatch
+PASS invalid Bloom label
+PASS null question
+PASS empty assessment
+PASS uncovered outcome warning
+PASS teaching prompt lecture
+PASS teaching prompt curriculum
+PASS teaching prompt lesson
+PASS teaching prompt exam
+PASS valid manifest
+PASS wrong title
+PASS wrong year
+PASS unknown citation
+PASS uncited literature claim
+PASS duplicate reference
+PASS duplicate DOI
+PASS invalid DOI
+PASS unsupported result
+PASS result with evidence locator
+PASS null reference
+PASS null claim
+PASS missing DOI
+PASS unavailable verification warning
+PASS publication prompt manuscript
+PASS publication prompt journal
+PASS publication prompt references
+PASS publication prompt reviewer

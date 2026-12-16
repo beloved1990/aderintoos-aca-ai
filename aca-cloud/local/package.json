@@ -1,0 +1,17 @@
+{
+  "name": "aderintoos-aca-ai",
+  "version": "2.0.0-rc.3",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file=.env server.mjs",
+    "test": "node security.test.mjs && node orchestration.test.mjs && node operations.test.mjs && node platform.test.mjs && node tenant.test.mjs && node validation.test.mjs && node citation.test.mjs && node teaching.test.mjs && node publication.test.mjs && node --test checks.test.mjs",
+    "tenant": "node --env-file=.env tenant.mjs"
+  },
+  "optionalDependencies": {
+    "pg": "^8.13.0"
+  }
+}

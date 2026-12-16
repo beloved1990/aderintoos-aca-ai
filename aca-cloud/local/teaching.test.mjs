@@ -1,0 +1,8 @@
+import assert from 'node:assert/strict';
+import {validateAssessment} from './teaching.mjs';
+import {buildPrompt} from './academic.mjs';
+const base={targetMarks:100,outcomes:['LO1','LO2'],questions:[{id:'Q1',text:'Explain HTTP request and response.',marks:40,outcomes:['LO1'],bloom:'understand',answer:'Explain method, path, status and body.',rubric:[{criterion:'Request',marks:20},{criterion:'Response',marks:20}]},{id:'Q2',text:'Implement an accessible HTML form.',marks:60,outcomes:['LO2'],bloom:'create',answer:'Use associated labels, input names and submit button.',rubric:[{criterion:'Labels',marks:30},{criterion:'Form structure',marks:30}]}]};
+const cases=[['valid 100-mark assessment',()=>{},true],['wrong total',d=>d.targetMarks=90,false],['negative marks',d=>d.questions[0].marks=-1,false],['fractional marks',d=>d.questions[0].marks=40.5,false],['duplicate question',d=>d.questions[1].id='Q1',false],['unknown outcome',d=>d.questions[0].outcomes=['LO9'],false],['missing answer',d=>d.questions[0].answer='',false],['rubric mismatch',d=>d.questions[0].rubric[0].marks=10,false],['invalid Bloom label',d=>d.questions[0].bloom='expert',false],['null question',d=>d.questions[0]=null,false],['empty assessment',d=>d.questions=[],false]];
+for(const [name,change,expected] of cases){const d=structuredClone(base);change(d);assert.equal(validateAssessment(d).ok,expected,name);console.log('PASS',name);}
+const d=structuredClone(base);d.outcomes.push('LO3');assert.equal(validateAssessment(d).warnings.length,1);console.log('PASS uncovered outcome warning');
+for(const mode of ['lecture','curriculum','lesson','exam']){assert.match(buildPrompt({mode,topic:'Web Development',context:''}),/human review/);console.log('PASS teaching prompt',mode);}

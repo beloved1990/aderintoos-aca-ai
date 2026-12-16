@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';import {normalizeDOI,verifyCitation} from './citation.mjs';
+const doi='10.1186/s41239-019-0171-0';
+assert.equal(normalizeDOI(' https://doi.org/'+doi.toUpperCase()+' '),doi);
+for(const d of ['', 'https://example.com','10.1234/a b','10.1234/a?b'])assert.throws(()=>normalizeDOI(d));
+const fixture={message:{DOI:doi,title:['Systematic review of research on artificial intelligence applications in higher education'],published:{'date-parts':[[2019]]}}};
+assert.equal((await verifyCitation(doi,async u=>{assert.equal(u,'https://api.crossref.org/works/'+encodeURIComponent(doi));return {ok:true,json:async()=>fixture}})).status,'metadata_found');
+assert.equal((await verifyCitation(doi,async()=>({status:404,ok:false}))).status,'not_found');
+await assert.rejects(verifyCitation(doi,async()=>({status:429,ok:false})),/429/);
+await assert.rejects(verifyCitation(doi,async()=>({ok:true,json:async()=>({message:{...fixture.message,DOI:'10.1234/wrong'}})})),/Unexpected/);
+await assert.rejects(verifyCitation(doi,async()=>{throw Error('network unavailable')}),/network/);
+console.log('Citation validation: normalization, malformed input, metadata match, missing DOI, rate limit, mismatched DOI and network failure passed (mocked).');
