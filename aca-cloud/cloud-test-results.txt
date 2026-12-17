@@ -3,60 +3,150 @@
 > node --test cloud.test.mjs
 
 TAP version 13
-# Subtest: reject missing token
-ok 1 - reject missing token
+# Subtest: unconfigured pilot
+ok 1 - unconfigured pilot
   ---
-  duration_ms: 1.720181
+  duration_ms: 1.098828
+  type: 'test'
+  ...
+# Subtest: reject missing token
+ok 2 - reject missing token
+  ---
+  duration_ms: 0.959695
+  type: 'test'
+  ...
+# Subtest: reject expired token
+ok 3 - reject expired token
+  ---
+  duration_ms: 11.971471
   type: 'test'
   ...
 # Subtest: reject other account
-ok 2 - reject other account
+ok 4 - reject other account
   ---
-  duration_ms: 22.025474
+  duration_ms: 1.119183
   type: 'test'
   ...
 # Subtest: reject GET
-ok 3 - reject GET
+ok 5 - reject GET
   ---
-  duration_ms: 0.12195
+  duration_ms: 0.397325
   type: 'test'
   ...
-# Subtest: list forwards user token
-ok 4 - list forwards user token
+# Subtest: reject invalid JSON string body
+ok 6 - reject invalid JSON string body
   ---
-  duration_ms: 0.743468
+  duration_ms: 0.428707
   type: 'test'
   ...
-# Subtest: insert ignores supplied owner
-ok 5 - insert ignores supplied owner
+# Subtest: reject array body
+ok 7 - reject array body
   ---
-  duration_ms: 1.137881
+  duration_ms: 0.277354
   type: 'test'
   ...
-# Subtest: agent saves draft
-ok 6 - agent saves draft
+# Subtest: list forwards user token and strips trailing slash
+ok 8 - list forwards user token and strips trailing slash
   ---
-  duration_ms: 0.759782
+  duration_ms: 0.567948
   type: 'test'
   ...
-# Subtest: invalid record
-ok 7 - invalid record
+# Subtest: insert succeeds with empty 201 response and ignores supplied owner
+ok 9 - insert succeeds with empty 201 response and ignores supplied owner
   ---
-  duration_ms: 0.477716
+  duration_ms: 0.978871
+  type: 'test'
+  ...
+# Subtest: invalid record reports reason
+ok 10 - invalid record reports reason
+  ---
+  duration_ms: 0.618814
+  type: 'test'
+  ...
+# Subtest: database failure is 502, not a user error
+ok 11 - database failure is 502, not a user error
+  ---
+  duration_ms: 0.486574
+  type: 'test'
+  ...
+# Subtest: remove valid id
+ok 12 - remove valid id
+  ---
+  duration_ms: 0.861851
+  type: 'test'
+  ...
+# Subtest: remove missing record is 404
+ok 13 - remove missing record is 404
+  ---
+  duration_ms: 0.430442
+  type: 'test'
+  ...
+# Subtest: remove rejects injection
+ok 14 - remove rejects injection
+  ---
+  duration_ms: 0.255646
+  type: 'test'
+  ...
+# Subtest: search requires query and ranks matches
+ok 15 - search requires query and ranks matches
+  ---
+  duration_ms: 1.758117
+  type: 'test'
+  ...
+# Subtest: graph
+ok 16 - graph
+  ---
+  duration_ms: 0.46067
+  type: 'test'
+  ...
+# Subtest: agent saves draft with memory evidence
+ok 17 - agent saves draft with memory evidence
+  ---
+  duration_ms: 0.62301
+  type: 'test'
+  ...
+# Subtest: agent input errors are reported
+ok 18 - agent input errors are reported
+  ---
+  duration_ms: 1.235451
+  type: 'test'
+  ...
+# Subtest: agent provider failure is 502 and nothing saved
+ok 19 - agent provider failure is 502 and nothing saved
+  ---
+  duration_ms: 0.296657
+  type: 'test'
+  ...
+# Subtest: agent not configured is 503
+ok 20 - agent not configured is 503
+  ---
+  duration_ms: 0.314568
   type: 'test'
   ...
 # Subtest: validation
-ok 8 - validation
+ok 21 - validation
   ---
-  duration_ms: 0.582931
+  duration_ms: 0.378371
   type: 'test'
   ...
-1..8
-# tests 8
+# Subtest: unknown action
+ok 22 - unknown action
+  ---
+  duration_ms: 0.1526
+  type: 'test'
+  ...
+# Subtest: config endpoint
+ok 23 - config endpoint
+  ---
+  duration_ms: 0.738519
+  type: 'test'
+  ...
+1..23
+# tests 23
 # suites 0
-# pass 8
+# pass 23
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 119.485708
+# duration_ms 86.193541

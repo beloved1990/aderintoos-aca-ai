@@ -71,121 +71,121 @@ TAP version 13
 # Subtest: career unmet
 ok 1 - career unmet
   ---
-  duration_ms: 1.791092
+  duration_ms: 0.874852
   type: 'test'
   ...
 # Subtest: career missing policy
 ok 2 - career missing policy
   ---
-  duration_ms: 0.166006
+  duration_ms: 0.227571
   type: 'test'
   ...
 # Subtest: funding valid
 ok 3 - funding valid
   ---
-  duration_ms: 0.810635
+  duration_ms: 0.326434
   type: 'test'
   ...
 # Subtest: funding expired
 ok 4 - funding expired
   ---
-  duration_ms: 0.169182
+  duration_ms: 0.070942
   type: 'test'
   ...
 # Subtest: funding invalid date
 ok 5 - funding invalid date
   ---
-  duration_ms: 0.164585
+  duration_ms: 0.15705
   type: 'test'
   ...
 # Subtest: funding excess
 ok 6 - funding excess
   ---
-  duration_ms: 0.157914
+  duration_ms: 0.065198
   type: 'test'
   ...
 # Subtest: funding negative
 ok 7 - funding negative
   ---
-  duration_ms: 0.14137
+  duration_ms: 0.141995
   type: 'test'
   ...
 # Subtest: supervision valid
 ok 8 - supervision valid
   ---
-  duration_ms: 0.385193
+  duration_ms: 0.123676
   type: 'test'
   ...
 # Subtest: supervision privacy
 ok 9 - supervision privacy
   ---
-  duration_ms: 0.476088
+  duration_ms: 0.156906
   type: 'test'
   ...
 # Subtest: admin valid
 ok 10 - admin valid
   ---
-  duration_ms: 0.485482
+  duration_ms: 0.196146
   type: 'test'
   ...
 # Subtest: admin duplicate
 ok 11 - admin duplicate
   ---
-  duration_ms: 0.222671
+  duration_ms: 0.082335
   type: 'test'
   ...
 # Subtest: admin false completion
 ok 12 - admin false completion
   ---
-  duration_ms: 0.104395
+  duration_ms: 0.044535
   type: 'test'
   ...
 # Subtest: quality critical
 ok 13 - quality critical
   ---
-  duration_ms: 0.091396
+  duration_ms: 0.035361
   type: 'test'
   ...
 # Subtest: quality resolution
 ok 14 - quality resolution
   ---
-  duration_ms: 0.083053
+  duration_ms: 0.029369
   type: 'test'
   ...
 # Subtest: quality unsupported resolution
 ok 15 - quality unsupported resolution
   ---
-  duration_ms: 0.079818
+  duration_ms: 0.028614
   type: 'test'
   ...
 # Subtest: unknown
 ok 16 - unknown
   ---
-  duration_ms: 0.068341
+  duration_ms: 0.029113
   type: 'test'
   ...
 # Subtest: null
 ok 17 - null
   ---
-  duration_ms: 0.115011
+  duration_ms: 0.030553
   type: 'test'
   ...
 # Subtest: teaching invalid
 ok 18 - teaching invalid
   ---
-  duration_ms: 0.330231
+  duration_ms: 0.26144
   type: 'test'
   ...
 # Subtest: publication invalid
 ok 19 - publication invalid
   ---
-  duration_ms: 0.29589
+  duration_ms: 0.261565
   type: 'test'
   ...
 # Subtest: career unknown and unmet distinguished
 ok 20 - career unknown and unmet distinguished
   ---
-  duration_ms: 0.206056
+  duration_ms: 0.081363
   type: 'test'
   ...
 1..20
@@ -196,4 +196,4 @@ ok 20 - career unknown and unmet distinguished
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 101.106153
+# duration_ms 51.435796
